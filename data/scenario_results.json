@@ -1,0 +1,26 @@
+{
+  "Baseline": {
+    "anxiety_change": 0.01417028113046917,
+    "confidence_change": -0.0014531484388536908,
+    "anxiety_peak": 0.23515759761670219,
+    "anxiety_peak_day": 75.75150300601202
+  },
+  "Mental Health Support": {
+    "anxiety_change": -0.034058304616638974,
+    "confidence_change": 0.024084923648845624,
+    "anxiety_peak": 0.2209873162146192,
+    "anxiety_peak_day": 0.0
+  },
+  "Improved Pedagogy": {
+    "anxiety_change": 0.007945043862268103,
+    "confidence_change": 0.030165416965874936,
+    "anxiety_peak": 0.22893236056791602,
+    "anxiety_peak_day": 56.03206412825651
+  },
+  "More Frequent Assessments": {
+    "anxiety_change": -0.03201458716660596,
+    "confidence_change": 0.023036254961093516,
+    "anxiety_peak": 0.2209873162146192,
+    "anxiety_peak_day": 0.0
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "fitted_parameters": {
+    "alpha": 0.40579364913821586,
+    "epsilon": 0.5,
+    "gamma": 0.40933007068372895,
+    "delta": 0.1656652438071946,
+    "sigma": 0.17899855435274353,
+    "rho": 0.35229226714953227
+  },
+  "real_data": {
+    "anxiety_change": 0.01103029366795795,
+    "confidence_change": -0.016161032815499625,
+    "anxiety_pre_mean": 0.22099385254018428,
+    "anxiety_post_mean": 0.2320241462081422,
+    "confidence_pre_mean": 0.8907836162802059,
+    "confidence_post_mean": 0.8746225834647063
+  },
+  "model_predictions": {
+    "anxiety_change": 0.01323497829356347,
+    "confidence_change": -0.015212201141678478
+  },
+  "optimization": {
+    "final_loss": 2.45594507378695e-08,
+    "success": true
+  }
+}
